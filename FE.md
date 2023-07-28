@@ -13,11 +13,6 @@
 # 디렉터리 구조 (업데이트 예정)
 ```
 📦 
-.github
-ISSUE_TEMPLATE
-issue-tracker-issue-template.md
-pull_request_template.md
-├─ README.md
 └─ fe
    ├─ .eslintrc.cjs
    ├─ .gitignore
