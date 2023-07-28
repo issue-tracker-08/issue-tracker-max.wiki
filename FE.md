@@ -32,30 +32,6 @@
    │  │  └─ index.ts
    │  ├─ assets
    │  │  └─ icon
-   │  │     ├─ Rectangle 16.svg
-   │  │     ├─ alertCircle.svg
-   │  │     ├─ archive.svg
-   │  │     ├─ calendar.svg
-   │  │     ├─ checkBoxActive.svg
-   │  │     ├─ checkBoxInitial.svg
-   │  │     ├─ checkOffCircle.svg
-   │  │     ├─ checkOnCircle.svg
-   │  │     ├─ chevronDown.svg
-   │  │     ├─ edit.svg
-   │  │     ├─ label.svg
-   │  │     ├─ logo.svg
-   │  │     ├─ milestone.svg
-   │  │     ├─ moon.svg
-   │  │     ├─ paperclip.svg
-   │  │     ├─ plus.svg
-   │  │     ├─ refreshCcw.svg
-   │  │     ├─ search.svg
-   │  │     ├─ smile.svg
-   │  │     ├─ sun.svg
-   │  │     ├─ trash.svg
-   │  │     ├─ userImageLarge.svg
-   │  │     ├─ userImageSmall.svg
-   │  │     └─ xSquare.svg
    │  ├─ components
    │  │  ├─ Dropdown
    │  │  │  ├─ DropdownIndicator.tsx
