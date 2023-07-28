@@ -1,6 +1,6 @@
 # 컴포넌트 구조 설계
 
-> https://www.figma.com/file/q6PM19inLAgy5wtybv6Zk8/Untitled?type=whiteboard&node-id=0-1&t=o0Ir89dEDbEsg4hS-0
+> [Figma](https://www.figma.com/file/q6PM19inLAgy5wtybv6Zk8/Untitled?type=whiteboard&node-id=0-1&t=o0Ir89dEDbEsg4hS-0)
 
 # 코딩 컨벤션
 1. event handler function naming: `on` `COMPONENT` `EVENT` ex. onDropdownClick
