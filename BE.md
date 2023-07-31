@@ -20,3 +20,5 @@
 - infrastructure
   - 외부와의 통신(DB, 메시징 시스템 등)을 담당하는 계층이다.
   - 해당 계층에서 얻어온 정보를 응용 계층 또는 도메인 계층에 전달하는 것이 주 역할이다.
+
+![image](https://github.com/issue-tracker-08/issue-tracker-max/assets/66981851/31b8648a-8f89-46b3-b00f-2e0ffd15b96d)
