@@ -1,5 +1,3 @@
-# 👟 이슈 트래커 Issue Tracker
-
 ## Members
 
 | <img src="https://avatars.githubusercontent.com/u/79886384?s=70&v=4" width=100 height=100 alt="avatar"/> | <img src="https://avatars.githubusercontent.com/u/111998760?v=4" width=100 height=100 alt="avatar"/> | <img src="https://avatars.githubusercontent.com/u/48724199?s=70&v=4" width=100 height=100 alt="avatar"/> | <img src="https://avatars.githubusercontent.com/u/57752068?s=70&v=4" width=100 height=100 alt="avatar"/> | <img src="https://avatars.githubusercontent.com/u/66981851?s=96&v=4" width=100 height=100 alt="avatar"/> | <img src="https://avatars.githubusercontent.com/u/104147789?v=4" width=100 height=100 alt="avatar"/> |
