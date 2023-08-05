@@ -1,0 +1,26 @@
+# Frontend
+- [FE](https://github.com/issue-tracker-08/issue-tracker-max/wiki/FE)
+
+# BackEnd
+- [BE](https://github.com/issue-tracker-08/issue-tracker-max/wiki/BE)
+
+# API 명세서
+- [API 명세서](https://github.com/issue-tracker-08/issue-tracker-max/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+
+# Database
+- [ERD](https://github.com/issue-tracker-08/issue-tracker-max/wiki/ERD)
+
+# Daily Scrum
+
+## 1주차
+[🌞 7월 25일 화요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9007%E2%80%9025)<br>
+[🌞 7월 26일 수요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9007%E2%80%9026)<br>
+[🌞 7월 27일 목요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9007%E2%80%9027)<br>
+[🌞 7월 28일 금요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9007%E2%80%9028)<br>
+
+## 2주차
+[🌞 7월 31일 월요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9007%E2%80%9031)<br>
+[🌞 8월 1일 화요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9001)<br>
+[🌞 8월 2일 수요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9002)<br>
+[🌞 8월 3일 목요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9003)<br>
+[🌞 8월 4일 금요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9004)<br>
