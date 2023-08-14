@@ -28,6 +28,10 @@
 [🌞 8월 3일 목요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9003)<br />
 [🌞 8월 4일 금요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9004)<br />
 
+### 3주차
+[🌞 8월 7일 월요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9007)<br />
+[🌞 8월 8일 화요일](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2023%E2%80%9008%E2%80%9008)<br />
+
 # 주간 회고
 [🔙 1주차](https://github.com/issue-tracker-08/issue-tracker-max/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)<br />
 [🔙 2주차](https://github.com/issue-tracker-08/issue-tracker-max/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)<br />
