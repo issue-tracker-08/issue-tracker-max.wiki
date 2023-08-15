@@ -6,6 +6,7 @@
 
 # BackEnd
 - [BE](https://github.com/issue-tracker-08/issue-tracker-max/wiki/BE)
+- [HTTPS 설정하기](https://github.com/issue-tracker-08/issue-tracker-max/wiki/Cerbot%EC%9C%BC%EB%A1%9C-HTTPS-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 # API 명세서
 - [API 명세서](https://github.com/issue-tracker-08/issue-tracker-max/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
