@@ -14,15 +14,15 @@ sudo apt install nginx
 
 ## 3. Certbot 설치
 HTTPS는 통신과정에서 인증서를 필요로 하기 때문에 인증서를 발급해야 합니다.
-이를 간단하게 진행해주는 Cerbot을 설치해줍니다. Cerbot은 무료 오픈소스 소프트웨어로 Let's Encrypt 인증서를 통해 HTTPS 설정을 가능하게 합니다.
+이를 간단하게 진행해주는 Certbot을 설치해줍니다. Certbot은 무료 오픈소스 소프트웨어로 Let's Encrypt 인증서를 통해 HTTPS 설정을 가능하게 합니다.
 
-아래의 명령어를 통해 Cerbot을 설치합니다.
+아래의 명령어를 통해 Certbot을 설치합니다.
 ```
 sudo snap install certbot --classic
 ```
 
 ## 4. 인증서 발급
-Cerbot은 도메인에 인증서를 발급해주면서 NGINX에 관련 설정을 자동으로 세팅해줍니다.
+Certbot은 도메인에 인증서를 발급해주면서 NGINX에 관련 설정을 자동으로 세팅해줍니다.
 
 아래 명령어를 입력해 인증서를 발급합니다.
 ```
