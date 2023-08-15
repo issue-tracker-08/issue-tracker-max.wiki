@@ -12,7 +12,7 @@ sudo apt update
 sudo apt install nginx
 ```
 
-## 3. Cerbot 설치
+## 3. Certbot 설치
 HTTPS는 통신과정에서 인증서를 필요로 하기 때문에 인증서를 발급해야 합니다.
 이를 간단하게 진행해주는 Cerbot을 설치해줍니다. Cerbot은 무료 오픈소스 소프트웨어로 Let's Encrypt 인증서를 통해 HTTPS 설정을 가능하게 합니다.
 
