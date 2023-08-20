@@ -10,7 +10,7 @@
 3. [Styled Component Transient props](https://styled-components.com/docs/api#transient-props)
 4. theme에서 사용하는 property 명시 ex. ${({ theme: { opacity } }) => opacity.hover};
 
-# 디렉터리 구조 (업데이트 예정)
+# 디렉터리 구조 
 ```
 📦 
 └─ fe
@@ -28,11 +28,17 @@
    │  └─ mockServiceWorker.js
    ├─ src
    │  ├─ App.tsx
+   │  ├─ ProtectedRoute.tsx
    │  ├─ api
-   │  │  └─ index.ts
+   │  │  ├─ fetcher.ts
+   │  │  ├─ index.ts
+   │  │  └─ type.ts
    │  ├─ assets
-   │  │  └─ icon
+   │  │  ├─ icon
    │  ├─ components
+   │  │  ├─ Auth
+   │  │  │  └─ GitHubLoginButton.tsx
+   │  │  ├─ Comment.tsx
    │  │  ├─ Dropdown
    │  │  │  ├─ DropdownIndicator.tsx
    │  │  │  ├─ DropdownItem.tsx
@@ -40,49 +46,103 @@
    │  │  │  └─ types.ts
    │  │  ├─ FilterBar.tsx
    │  │  ├─ Header.tsx
-   │  │  ├─ Issues
-   │  │  │  └─ IssueItem.tsx
+   │  │  ├─ IssueDetail
+   │  │  │  ├─ IssueCommentContainer.tsx
+   │  │  │  ├─ IssueDetailBody.tsx
+   │  │  │  └─ IssueDetailHeader.tsx
+   │  │  ├─ Label
+   │  │  │  ├─ LabelEditor.tsx
+   │  │  │  └─ LabelTag.tsx
+   │  │  ├─ Milestone
+   │  │  │  └─ MilestoneEditor.tsx
+   │  │  ├─ NavigationBar.tsx
+   │  │  ├─ Pagination.tsx
    │  │  ├─ Table
-   │  │  │  ├─ Table.tsx
-   │  │  │  ├─ TableBody.tsx
-   │  │  │  ├─ TableBodyIssues.tsx
-   │  │  │  ├─ TableHeader.tsx
-   │  │  │  ├─ TableHeaderIssues.tsx
-   │  │  │  └─ index.ts
+   │  │  │  ├─ IssuesTable
+   │  │  │  │  ├─ IssuesFiltersDropdowns.tsx
+   │  │  │  │  ├─ IssuesTable.tsx
+   │  │  │  │  ├─ IssuesTableBody.tsx
+   │  │  │  │  ├─ IssuesTableHeader.tsx
+   │  │  │  │  └─ IssuesTableItem.tsx
+   │  │  │  ├─ LabelsTable
+   │  │  │  │  ├─ LabelsTableBody.tsx
+   │  │  │  │  ├─ LabelsTableHeader.tsx
+   │  │  │  │  └─ LabelsTableItem.tsx
+   │  │  │  ├─ MilestonesTable
+   │  │  │  │  ├─ MilestonesTable.tsx
+   │  │  │  │  ├─ MilestonesTableBody.tsx
+   │  │  │  │  ├─ MilestonesTableHeader.tsx
+   │  │  │  │  ├─ MilestonesTableItem.tsx
+   │  │  │  │  └─ index.tsx
+   │  │  │  └─ Table.style.ts
    │  │  └─ common
+   │  │     ├─ Avatar.tsx
    │  │     ├─ Button
    │  │     │  ├─ BaseButton.tsx
    │  │     │  ├─ Button.tsx
-   │  │     │  ├─ ContainerButton.tsx
-   │  │     │  ├─ GhostButton.tsx
-   │  │     │  ├─ OutlineButton.tsx
    │  │     │  ├─ constants.ts
    │  │     │  └─ index.tsx
+   │  │     ├─ Group
+   │  │     │  ├─ CheckboxGroup.tsx
+   │  │     │  ├─ Fieldset.tsx
+   │  │     │  └─ RadioGroup.tsx
    │  │     ├─ Input
+   │  │     │  ├─ CircleCheckbox.tsx
    │  │     │  ├─ InputCheckbox.tsx
    │  │     │  └─ InputRadio.tsx
+   │  │     ├─ Label.style.ts
    │  │     ├─ Logo.tsx
+   │  │     ├─ ProgressBar.tsx
+   │  │     ├─ Sidebar
+   │  │     │  ├─ AssigneeField.tsx
+   │  │     │  ├─ Container.style.ts
+   │  │     │  ├─ LabelField.tsx
+   │  │     │  ├─ MilestoneField.tsx
+   │  │     │  └─ Sidebar.tsx
    │  │     ├─ TabBar.tsx
+   │  │     ├─ TextArea
+   │  │     │  ├─ FileUploadArea.tsx
+   │  │     │  ├─ TextAreaContainer.tsx
+   │  │     │  └─ TextAreaWrapper.tsx
    │  │     ├─ TextInput.tsx
    │  │     └─ ToggleSwitch.tsx
+   │  ├─ context
+   │  │  ├─ IssuesFilterContext.tsx
+   │  │  ├─ authContext.tsx
+   │  │  ├─ checkboxContext.tsx
+   │  │  ├─ radioContext.tsx
+   │  │  └─ themeModeContext.tsx
+   │  ├─ customTypes
+   │  │  └─ index.ts
    │  ├─ hooks
+   │  │  ├─ useFetch.ts
    │  │  └─ useInput.tsx
    │  ├─ main.tsx
    │  ├─ mocks
    │  │  ├─ browser.ts
+   │  │  ├─ data.ts
    │  │  └─ handlers.ts
    │  ├─ pages
-   │  │  ├─ AuthPage.tsx
-   │  │  ├─ LoginPage.tsx
+   │  │  ├─ Auth
+   │  │  │  ├─ AuthPage.tsx
+   │  │  │  ├─ LoginPage.tsx
+   │  │  │  └─ SignupPage.tsx
    │  │  ├─ MainPage
+   │  │  │  ├─ IssueDetailPage.tsx
    │  │  │  ├─ IssuesPage.tsx
-   │  │  │  └─ MainPage.tsx
-   │  │  └─ SignupPage.tsx
+   │  │  │  ├─ LabelPage.tsx
+   │  │  │  ├─ MainPage.tsx
+   │  │  │  ├─ MilestonePage.tsx
+   │  │  │  └─ NewIssuePage.tsx
+   │  │  └─ NotFoundPage.tsx
    │  ├─ styles
    │  │  ├─ GlobalStyle.tsx
    │  │  └─ designSystem.ts
    │  ├─ utils
-   │  │  └─ style.ts
+   │  │  ├─ compareSet.ts
+   │  │  ├─ generateFilterText.ts
+   │  │  ├─ style.ts
+   │  │  └─ time.ts
    │  └─ vite-env.d.ts
    ├─ tsconfig.json
    ├─ tsconfig.node.json
