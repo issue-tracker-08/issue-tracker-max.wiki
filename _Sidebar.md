@@ -3,6 +3,7 @@
 
 # Frontend
 - [FE](https://github.com/issue-tracker-08/issue-tracker-max/wiki/FE)
+- [DEMO](https://github.com/issue-tracker-08/issue-tracker-max/wiki/DEMO)
 
 # BackEnd
 - [BE](https://github.com/issue-tracker-08/issue-tracker-max/wiki/BE)
